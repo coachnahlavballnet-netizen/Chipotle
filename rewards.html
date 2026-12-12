@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rewards — Join free</title>
+  <meta name="description" content="Join rewards for first dibs on new menu drops.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="rewards">
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="page-hero kraft">
+      <div class="wrap">
+        <span class="sticker">Rewards</span>
+        <h1 class="stack">Eat. Earn.<br>Repeat.</h1>
+        <p>Free to join. Get first dibs on every new drop, plus <span data-ph>[[REWARDS PERK]]</span>.</p>
+      </div>
+    </section>
+    <section class="section" style="padding-top:30px">
+      <div class="wrap form-layout">
+        <form class="panel" data-form="REWARDS" data-offer="Rewards" data-handoff="message" novalidate>
+          <div class="steps" aria-hidden="true"><span class="on"></span><span></span></div>
+        <fieldset data-step="1">
+          <legend>Join for free</legend>
+          <div class="field-row">
+            <div class="field"><label for="r-fn">First name</label><input id="r-fn" name="first_name" autocomplete="given-name" required></div>
+            <div class="field"><label for="r-ln">Last name</label><input id="r-ln" name="last_name" autocomplete="family-name" required></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="r-em">Email</label><input id="r-em" name="email" type="email" autocomplete="email" required></div>
+            <div class="field"><label for="r-ph">Phone</label><input id="r-ph" name="phone" type="tel" autocomplete="tel" required></div>
+          </div>
+          <div class="form-actions"><button class="btn btn--primary" type="button" data-next-step>Next →</button></div>
+          <p class="form-note">We save your details first, so you never have to type them twice.</p>
+        </fieldset>
+        <fieldset data-step="2" hidden>
+          <legend>A little about you <span class="opt">(all optional)</span></legend>
+          <div class="field"><label for="r-bday">Birthday <span class="opt">(optional, month and day)</span></label><input id="r-bday" name="birthday" placeholder="MM/DD" inputmode="numeric" pattern="^(0?[1-9]|1[0-2])/(0?[1-9]|[12][0-9]|3[01])$"></div>
+          <div class="field">
+            <span class="label">Your go-to order <span class="opt">(optional)</span></span>
+            <div class="choice-group">
+              <label class="choice"><input type="radio" name="go_to" value="Bowl"><span>🥙 Bowl</span></label>
+              <label class="choice"><input type="radio" name="go_to" value="Burrito"><span>🌯 Burrito</span></label>
+              <label class="choice"><input type="radio" name="go_to" value="Tacos"><span>🌮 Tacos</span></label>
+              <label class="choice"><input type="radio" name="go_to" value="Salad"><span>🥗 Salad</span></label>
+            </div>
+          </div>
+          <label class="check"><input type="checkbox" name="texts_ok" value="Yes"> Text me about drops and deals <span class="opt">(optional)</span></label>
+          <div class="field">
+            <label for="r-ref">Who referred you? <span class="opt">(optional)</span></label>
+            <input id="r-ref" name="referred_by" placeholder="First name and last name or initial">
+          </div>
+          <button class="linkish" type="button" data-show-code>Have a referral code instead?</button>
+          <div class="field" data-code-wrap hidden><label for="r-code">Referral code</label><input id="r-code" name="referral_code"></div>
+          <div class="form-actions">
+            <button class="btn" type="button" data-prev-step>← Back</button>
+            <button class="btn btn--primary" type="submit">Join rewards →</button>
+          </div>
+          <p class="form-note">By submitting, you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
+          <div class="form-msg" role="status" aria-live="polite" hidden></div>
+        </fieldset>
+          <template data-success>Welcome to the club! 🥳 Check your inbox for next steps.</template>
+        </form>
+        <aside class="side">
+          <div class="panel">
+            <h3>What you get</h3>
+            <ul class="next-list">
+              <li>First dibs on new menu drops</li>
+              <li data-ph>[[REWARDS PERK 1]]</li>
+              <li data-ph>[[REWARDS PERK 2]]</li>
+            </ul>
+          </div>
+          <div class="panel" style="background:var(--gold-soft)">
+            <h3>Already a member?</h3>
+            <a class="btn btn--sm" href="#" data-member>Manage my rewards →</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/site-config.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/main.js"></script>
+  <script>document.querySelectorAll("[data-member]").forEach(a => a.href = SITE_CONFIG.links.MEMBER_PORTAL_URL);</script>
+  <script src="js/forms.js"></script>
+</body>
+</html>

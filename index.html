@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home — Build your bowl</title>
+  <meta name="description" content="Bowls, burritos, tacos and more. Build it your way and order ahead.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+  <div id="site-header"></div>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero kraft">
+      <div class="wrap hero__grid">
+        <div>
+          <a class="drop-link" href="order.html?item=drop"><span class="badge">New drop</span> <span data-ph>[[LIMITED-TIME ITEM]] →</span></a>
+          <h1 class="stack">Your bowl.<br>Your rules.<br><em>No notes.</em></h1>
+          <p class="hero__sub">Rice, beans, protein, salsa and all the extras. Build it how you like it, order ahead, skip the line.</p>
+          <div class="hero__ctas">
+            <a class="btn btn--primary" href="menu.html">Order now →</a>
+            <a class="btn" href="#menu">See what's good</a>
+          </div>
+          <p style="margin-top:22px"><span class="scribble">it's giving extra guac ↗</span></p>
+        </div>
+        <div class="hero__art" aria-hidden="true">
+          <div class="blob"></div>
+          <div class="hero__emoji">🥙</div>
+          <span class="float float--1">🥑</span>
+          <span class="float float--2">🌶️</span>
+          <span class="float float--3">🌮</span>
+          <div class="spin-badge">
+            <svg viewBox="0 0 130 130"><defs><path id="c" d="M65,65 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs>
+              <text><textPath href="#c">build it your way ✦ build it your way ✦</textPath></text></svg>
+            <b>🌯</b>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rewards strip (lead capture) -->
+    <section class="strip" aria-label="Rewards">
+      <div class="wrap strip__inner">
+        <span class="stamp" aria-hidden="true">⭐</span>
+        <h2 class="stack">Join rewards. Get first dibs on every drop.</h2>
+        <div class="strip__actions">
+          <a class="btn btn--gold" href="rewards.html">Join free →</a>
+          <a class="link" href="#" data-member>Sign in</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu rows -->
+    <section class="section" id="menu">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2 class="stack">What are we eating?</h2>
+            <p>Pick a base. We'll take it from there.</p>
+          </div>
+          <span class="swipe-hint">swipe →</span>
+        </div>
+        <div class="row" data-menu-row="mains"></div>
+      </div>
+    </section>
+
+    <!-- What's inside -->
+    <section class="section section--paper kraft" id="inside">
+      <div class="wrap">
+        <div class="section-head" style="justify-content:center;text-align:center">
+          <div>
+            <h2 class="stack">What's inside</h2>
+            <p>Mix and match. No wrong answers (okay, maybe one).</p>
+          </div>
+        </div>
+        <div class="inside">
+          <div class="inside__group">
+            <h3><span>Pick a protein</span></h3>
+            <ul class="ingredients">
+              <li><b>🥩</b>Steak</li><li><b>🍗</b>Chicken</li><li><b>🐖</b>Pulled pork</li>
+              <li><b>🔥</b>Smoked beef</li><li><b>🌱</b>Plant-based</li><li><b>🫑</b>Veggies</li>
+            </ul>
+          </div>
+          <div class="inside__group">
+            <h3><span>Rice, beans & veg</span></h3>
+            <ul class="ingredients">
+              <li><b>🍚</b>White rice</li><li><b>🌾</b>Brown rice</li><li><b>⚫</b>Black beans</li>
+              <li><b>🟤</b>Pinto beans</li><li><b>🧅</b>Fajita veg</li><li><b>🌽</b>Corn</li>
+            </ul>
+          </div>
+          <div class="inside__group">
+            <h3><span>Top it off</span></h3>
+            <ul class="ingredients">
+              <li><b>🍅</b>Fresh salsa</li><li><b>🌶️</b>Hot salsa</li><li><b>🥛</b>Sour cream</li>
+              <li><b>🧀</b>Cheese</li><li><b>🥑</b>Guac</li><li><b>🥬</b>Lettuce</li>
+            </ul>
+          </div>
+        </div>
+        <p class="form-note" style="text-align:center;margin-top:24px">Ingredient list is a starting point. Swap in your real menu in <code>index.html</code>.</p>
+      </div>
+    </section>
+
+    <!-- Featured drop -->
+    <section class="section">
+      <div class="wrap">
+        <div class="drop">
+          <div class="drop__copy">
+            <span class="sticker">Limited time only</span>
+            <h2 class="stack" data-ph>[[LIMITED-TIME ITEM]]</h2>
+            <p data-ph>[[LIMITED-TIME DESCRIPTION]]</p>
+            <div><a class="btn btn--gold" href="order.html?item=drop">Notify me when it drops 🔔</a></div>
+          </div>
+          <div class="drop__art" aria-hidden="true"><span>🔥</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- More -->
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <div class="section-head"><div><h2 class="stack">Sides & snacks</h2><p>For the table. Or just you. We don't judge.</p></div><span class="swipe-hint">swipe →</span></div>
+        <div class="row" data-menu-row="more"></div>
+      </div>
+    </section>
+
+    <!-- Hungry? flowchart -->
+    <section class="section section--paper">
+      <div class="wrap">
+        <div class="flow" role="img" aria-label="A joke flowchart: Hungry? Yes or no, either way you end up ordering a bowl.">
+          <div class="flow__node flow__node--q">Hungry?</div>
+          <div class="flow__col">
+            <span class="flow__yes">yes ↓</span>
+            <div class="flow__node">Build a bowl</div>
+          </div>
+          <div class="flow__col">
+            <span class="flow__no">no ↓</span>
+            <div class="flow__node">You will be. Eventually.</div>
+          </div>
+          <div class="flow__node flow__node--end">Get in your bowl era →</div>
+        </div>
+        <p style="text-align:center;margin-top:26px"><a class="btn btn--primary" href="menu.html">Start my order →</a></p>
+      </div>
+    </section>
+
+    <!-- Crowd pleasers -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head"><div><h2 class="stack">Feeding the group chat?</h2><p>Parties, practices, office lunches. We've got the whole crew.</p></div></div>
+        <div class="duo">
+          <article class="big-card big-card--catering">
+            <div class="big-card__top"><h3 class="stack">Catering</h3><span aria-hidden="true">📦</span></div>
+            <div class="big-card__body">
+              <ul class="chips">
+                <li data-ph>[[MIN]]–[[MAX]] people</li>
+                <li data-ph>From [[PRICE / person]]</li>
+                <li>Build-your-own bar</li>
+                <li>Chips & dip by the tray</li>
+                <li data-ph>[[NOTICE]] notice</li>
+              </ul>
+              <a class="btn btn--gold btn--block" href="catering.html">Get a catering quote →</a>
+            </div>
+          </article>
+          <article class="big-card big-card--group">
+            <div class="big-card__top"><h3 class="stack">Group order</h3><span aria-hidden="true">🙌</span></div>
+            <div class="big-card__body">
+              <ul class="chips">
+                <li data-ph>Up to [[MAX MEALS]] meals</li>
+                <li>Everyone picks their own</li>
+                <li>Normal menu prices</li>
+                <li>Organizer pays</li>
+              </ul>
+              <a class="btn btn--gold btn--block" href="group-order.html">Start a group order →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Word wall -->
+    <section class="wordwall kraft" aria-hidden="true">
+      <p><span>black beans</span> · <span>lime</span> · <span>cilantro</span> · <span>double protein</span> · <span>queso</span> · <span>extra guac</span> · <span>corn salsa</span> · <span>fajita veg</span> · <span>no crumbs</span> · <span>brown rice</span> · <span>hot salsa</span> · <span>tortilla on the side</span> · <span>bowl era</span> · <span>chips</span> · <span>main character meal</span></p>
+    </section>
+
+    <!-- Notify me -->
+    <section class="section">
+      <div class="wrap">
+        <div class="notify">
+          <div>
+            <h2 class="stack">Don't miss the next drop.</h2>
+            <p>New menu items, deals and openings. Straight to your inbox.</p>
+          </div>
+          <form data-form="NOTIFY" data-offer="Newsletter" data-handoff="message" novalidate>
+            <div class="inline-form">
+              <label class="sr-only" for="n-email">Email</label>
+              <input id="n-email" name="email" type="email" autocomplete="email" placeholder="you@email.com" required>
+              <button class="btn btn--dark" type="submit">Keep me posted</button>
+            </div>
+            <p class="form-note" style="margin-top:10px">By signing up, you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
+            <div class="form-msg" role="status" aria-live="polite" hidden style="margin-top:12px"></div>
+            <template data-success>You're on the list! Watch your inbox for the next drop.</template>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/site-config.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/forms.js"></script>
+  <script>document.querySelectorAll("[data-member]").forEach(a => a.href = SITE_CONFIG.links.MEMBER_PORTAL_URL);</script>
+</body>
+</html>

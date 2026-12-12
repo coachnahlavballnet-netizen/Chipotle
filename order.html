@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Start your order</title>
+  <meta name="description" content="Start your order. We save your details, then send you to checkout.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="menu">
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="page-hero kraft">
+      <div class="wrap">
+        <div class="item-hero">
+          <div class="card__art" id="o-art" aria-hidden="true"><span>🥙</span></div>
+          <div>
+            <span class="badge" id="o-badge" hidden></span>
+            <h1 class="stack" id="o-name">Your order</h1>
+            <p id="o-line"></p>
+            <p style="margin-top:8px;font-weight:700" id="o-price"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:30px">
+      <div class="wrap form-layout">
+        <!-- Order form (live items) -->
+        <form class="panel" id="order-form" data-form="ORDER" data-handoff="checkout" novalidate>
+          <div class="steps" aria-hidden="true"><span class="on"></span><span></span></div>
+        <fieldset data-step="1">
+          <legend>Who's eating?</legend>
+          <div class="field-row">
+            <div class="field"><label for="o-fn">First name</label><input id="o-fn" name="first_name" autocomplete="given-name" required></div>
+            <div class="field"><label for="o-ln">Last name</label><input id="o-ln" name="last_name" autocomplete="family-name" required></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="o-em">Email</label><input id="o-em" name="email" type="email" autocomplete="email" required></div>
+            <div class="field"><label for="o-ph">Phone</label><input id="o-ph" name="phone" type="tel" autocomplete="tel" required></div>
+          </div>
+          <div class="form-actions"><button class="btn btn--primary" type="button" data-next-step>Next →</button></div>
+          <p class="form-note">We save your details first, so you never have to type them twice.</p>
+        </fieldset>
+        <fieldset data-step="2" hidden>
+          <legend>Make it a meal?</legend>
+          <div id="o-upsells" style="display:grid;gap:12px"></div>
+          <div class="field">
+            <span class="label">Pickup or delivery?</span>
+            <div class="choice-group">
+              <label class="choice"><input type="radio" name="fulfillment" value="Pickup" checked><span>🛍️ Pickup</span></label>
+              <label class="choice"><input type="radio" name="fulfillment" value="Delivery"><span>🛵 Delivery</span></label>
+            </div>
+          </div>
+          <div class="field">
+            <label for="o-ref">Who referred you? <span class="opt">(optional)</span></label>
+            <input id="o-ref" name="referred_by" placeholder="First name and last name or initial">
+          </div>
+          <button class="linkish" type="button" data-show-code>Have a referral code instead?</button>
+          <div class="field" data-code-wrap hidden><label for="o-code">Referral code</label><input id="o-code" name="referral_code"></div>
+          <div class="form-actions">
+            <button class="btn" type="button" data-prev-step>← Back</button>
+            <button class="btn btn--primary" type="submit">Go to checkout →</button>
+          </div>
+          <p class="form-note">Your order is finished securely through <span data-brand="checkoutTool"></span>. You'll pick toppings and pay there next.</p>
+          <p class="form-note">By submitting, you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
+          <div class="form-msg" role="status" aria-live="polite" hidden></div>
+        </fieldset>
+          <template data-success>Nice! Taking you to checkout to build it out…</template>
+        </form>
+
+        <!-- Notify-me form (coming-soon items) -->
+        <form class="panel" id="notify-form" data-form="NOTIFY" data-handoff="message" novalidate hidden>
+          <h2>Be first in line 🔔</h2>
+          <p>This one isn't out yet. Drop your info and we'll tell you the day it lands.</p>
+          <fieldset>
+            <div class="field-row">
+              <div class="field"><label for="nt-fn">First name</label><input id="nt-fn" name="first_name" autocomplete="given-name" required></div>
+              <div class="field"><label for="nt-em">Email</label><input id="nt-em" name="email" type="email" autocomplete="email" required></div>
+            </div>
+            <button class="btn btn--gold" type="submit">Notify me</button>
+          <p class="form-note">By submitting, you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
+          <div class="form-msg" role="status" aria-live="polite" hidden></div>
+          </fieldset>
+          <template data-success>You're on the list! We'll email you the day it drops.</template>
+        </form>
+
+        <aside class="side">
+          <div class="panel">
+            <h3>What happens next</h3>
+            <ol class="next-list">
+              <li>Tell us who's eating.</li>
+              <li>Add chips or a drink if you want.</li>
+              <li>Build it and pay at checkout. Name and email already filled in.</li>
+            </ol>
+          </div>
+          <div class="panel" style="background:var(--gold-soft)">
+            <h3>Feeding a crowd?</h3>
+            <p style="margin-bottom:14px">Catering and group orders have their own page.</p>
+            <a class="btn btn--sm" href="catering.html">Catering →</a>
+          </div>
+        </aside>
+      </div>
+
+      <div class="wrap also">
+        <h2 class="stack">You might also like</h2>
+        <div class="row row--3" id="o-also"></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/site-config.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+  (function () {
+    const p = new URLSearchParams(location.search);
+    const item = CATALOG.get(p.get("item")) || CATALOG.get("bowl");
+    const ph = SITE.ph;
+    document.title = (item.name.startsWith("[[") ? "Limited-time item" : item.name) + " — Start your order";
+    document.getElementById("o-name").innerHTML = ph(item.name);
+    document.getElementById("o-line").innerHTML = ph(item.line);
+    document.getElementById("o-price").innerHTML = ph(item.price);
+    const art = document.getElementById("o-art");
+    art.classList.add("card__art--" + (item.tint || "gold"));
+    art.firstElementChild.textContent = item.emoji;
+    const b = CATALOG.badges[item.status];
+    if (b) { const el = document.getElementById("o-badge"); el.textContent = b.text; el.className = "badge " + b.cls; el.hidden = false; }
+
+    const orderForm = document.getElementById("order-form");
+    const notifyForm = document.getElementById("notify-form");
+    if (item.status === "coming" || item.status === "soldout") {
+      orderForm.remove();
+      notifyForm.hidden = false;
+      notifyForm.dataset.offer = "Notify: " + item.name;
+      if (item.status === "soldout") notifyForm.querySelector("h2").textContent = "Join the waitlist";
+    } else {
+      notifyForm.remove();
+      orderForm.dataset.offer = item.name;
+      orderForm.dataset.item = item.orderAs || item.id;
+      const box = document.getElementById("o-upsells");
+      if (item.upsell) {
+        box.innerHTML = CATALOG.upsells.map(u => `
+          <label class="upsell"><span class="label">${u.label} <span class="opt">+ ${ph(u.price)}</span></span>
+          <span class="choice"><input type="checkbox" name="add_${u.key}" value="Yes" data-upsell="${u.key}"><span>Yes, add it</span></span></label>`).join("");
+      } else {
+        box.remove();
+        orderForm.querySelector("[data-step='2'] legend").textContent = "Almost done";
+      }
+    }
+    const also = (item.also || []).slice(0, 3).map(id => CATALOG.get(id)).filter(Boolean);
+    document.getElementById("o-also").innerHTML = also.map(SITE.card).join("");
+  })();
+  </script>
+  <script src="js/forms.js"></script>
+</body>
+</html>

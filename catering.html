@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catering — Get a quote</title>
+  <meta name="description" content="Catering for parties, teams and offices. Tell us about your event and we will send a quote.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="catering">
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="page-hero kraft">
+      <div class="wrap">
+        <span class="sticker">Catering</span>
+        <h1 class="stack">Feed the whole<br>group chat.</h1>
+        <p>Build-your-own bars, burritos by the box, chips and dip by the tray. Tell us about your event and we'll send a quote <span data-brand="responseTime"></span>.</p>
+      </div>
+    </section>
+    <section class="section" style="padding-top:30px">
+      <div class="wrap form-layout">
+        <form class="panel" data-form="CATERING" data-offer="Catering" data-handoff="message" novalidate>
+          <div class="steps" aria-hidden="true"><span class="on"></span><span></span></div>
+        <fieldset data-step="1">
+          <legend>Who's planning?</legend>
+          <div class="field-row">
+            <div class="field"><label for="c-fn">First name</label><input id="c-fn" name="first_name" autocomplete="given-name" required></div>
+            <div class="field"><label for="c-ln">Last name</label><input id="c-ln" name="last_name" autocomplete="family-name" required></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="c-em">Email</label><input id="c-em" name="email" type="email" autocomplete="email" required></div>
+            <div class="field"><label for="c-ph">Phone</label><input id="c-ph" name="phone" type="tel" autocomplete="tel" required></div>
+          </div>
+          <div class="form-actions"><button class="btn btn--primary" type="button" data-next-step>Next →</button></div>
+          <p class="form-note">We save your details first, so you never have to type them twice.</p>
+        </fieldset>
+        <fieldset data-step="2" hidden>
+          <legend>Tell us about the event</legend>
+          <div class="field-row">
+            <div class="field"><label for="c-date">Event date</label><input id="c-date" name="event_date" type="date" required></div>
+            <div class="field"><label for="c-time">Time to eat</label><input id="c-time" name="event_time" type="time"></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="c-ppl">How many people?</label><input id="c-ppl" name="headcount" type="number" min="1" inputmode="numeric" required></div>
+            <div class="field"><label for="c-org">Organization <span class="opt">(optional)</span></label><input id="c-org" name="organization" autocomplete="organization"></div>
+          </div>
+          <div class="field">
+            <span class="label">Pickup or delivery?</span>
+            <div class="choice-group">
+              <label class="choice"><input type="radio" name="fulfillment" value="Pickup" checked><span>Pickup</span></label>
+              <label class="choice"><input type="radio" name="fulfillment" value="Delivery"><span>Delivery</span></label>
+            </div>
+          </div>
+          <div class="field"><label for="c-addr">Delivery address or area <span class="opt">(if delivery)</span></label><input id="c-addr" name="address" autocomplete="street-address"></div>
+          <div class="field">
+            <span class="label">What sounds good? <span class="opt">(pick any)</span></span>
+            <div class="choice-group">
+              <label class="choice"><input type="checkbox" name="interested_in" value="Build-your-own bar"><span>Build-your-own bar</span></label>
+              <label class="choice"><input type="checkbox" name="interested_in" value="Burritos by the box"><span>Burritos by the box</span></label>
+              <label class="choice"><input type="checkbox" name="interested_in" value="Chips & dip"><span>Chips & dip</span></label>
+              <label class="choice"><input type="checkbox" name="interested_in" value="Drinks"><span>Drinks</span></label>
+            </div>
+          </div>
+          <div class="field"><label for="c-budget">Budget range <span class="opt">(optional)</span></label><input id="c-budget" name="budget" placeholder="e.g. $300–$500"></div>
+          <div class="field"><label for="c-notes">Anything else? <span class="opt">(optional)</span></label><textarea id="c-notes" name="notes" placeholder="Dietary needs, setup, timing…"></textarea></div>
+          <div class="field">
+            <label for="c-ref">Who referred you? <span class="opt">(optional)</span></label>
+            <input id="c-ref" name="referred_by" placeholder="First name and last name or initial">
+          </div>
+          <button class="linkish" type="button" data-show-code>Have a referral code instead?</button>
+          <div class="field" data-code-wrap hidden><label for="c-code">Referral code</label><input id="c-code" name="referral_code"></div>
+          <div class="form-actions">
+            <button class="btn" type="button" data-prev-step>← Back</button>
+            <button class="btn btn--primary" type="submit">Request my quote →</button>
+          </div>
+          <p class="form-note">By submitting, you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
+          <div class="form-msg" role="status" aria-live="polite" hidden></div>
+        </fieldset>
+          <template data-success>Request received! 🎉 We'll send your quote <span class="ph">[[RESPONSE TIME]]</span>. Once you say yes, we'll email a deposit link to lock in your date.</template>
+        </form>
+        <aside class="side">
+          <div class="panel">
+            <h3>Have these ready</h3>
+            <ul class="next-list">
+              <li>Date and time</li>
+              <li>Headcount</li>
+              <li>Pickup or delivery address</li>
+              <li>Any allergies or dietary needs</li>
+            </ul>
+          </div>
+          <div class="panel" style="background:var(--avocado-soft)">
+            <h3>The details</h3>
+            <ul class="next-list">
+              <li data-ph>[[MIN]]–[[MAX]] people</li>
+              <li data-ph>From [[PRICE / person]]</li>
+              <li data-ph>Needs [[NOTICE]] notice</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+      <div class="wrap also">
+        <h2 class="stack">Smaller crew?</h2>
+        <div class="row row--3" data-also-like="family"></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/site-config.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>
