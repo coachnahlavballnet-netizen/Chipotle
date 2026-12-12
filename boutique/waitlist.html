@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join the waitlist</title>
+  <meta name="description" content="Get an email when this piece drops or restocks.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Caveat:wght@600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="shop">
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap item-hero">
+        <div id="w-art"></div>
+        <div>
+          <span class="badge" id="w-badge" hidden></span>
+          <h1 id="w-name" style="font-size:clamp(44px,7vw,80px)">Waitlist</h1>
+          <p id="w-price" style="font-weight:700"></p>
+        </div>
+      </div>
+    </section>
+    <section class="section" style="padding-top:40px">
+      <div class="wrap form-layout">
+        <form class="panel" id="w-form" data-form="WAITLIST" data-handoff="message" novalidate>
+          <h2 id="w-title">Get it <em>first</em></h2>
+          <p id="w-sub">Leave your info and we'll email you the moment it's ready.</p>
+          <fieldset>
+            <div class="field-row">
+              <div class="field"><label for="w-fn">First name</label><input id="w-fn" name="first_name" autocomplete="given-name" required></div>
+              <div class="field"><label for="w-em">Email</label><input id="w-em" name="email" type="email" autocomplete="email" required></div>
+            </div>
+            <div class="field"><span class="label">Your size</span><div class="choice-group"><label class="choice"><input type="radio" required name="sizes" value="XS"><span>XS</span></label><label class="choice"><input type="radio" required name="sizes" value="S"><span>S</span></label><label class="choice"><input type="radio" required name="sizes" value="M"><span>M</span></label><label class="choice"><input type="radio" required name="sizes" value="L"><span>L</span></label><label class="choice"><input type="radio" required name="sizes" value="XL"><span>XL</span></label><label class="choice"><input type="radio" required name="sizes" value="1X"><span>1X</span></label><label class="choice"><input type="radio" required name="sizes" value="2X"><span>2X</span></label><label class="choice"><input type="radio" required name="sizes" value="3X"><span>3X</span></label></div></div>
+            <button class="btn btn--cherry" type="submit">Notify me</button>
+          <p class="form-note">By submitting, you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
+          <div class="form-msg" role="status" aria-live="polite" hidden></div>
+          </fieldset>
+          <template data-success>You're on the list! We'll email you the moment it's ready.</template>
+        </form>
+        <aside class="side">
+          <div class="panel">
+            <h3>Good to know</h3>
+            <ul class="next-list"><li>One email when it's ready. That's it.</li><li>Small batches sell out fast, so we'll tell you right away.</li></ul>
+          </div>
+        </aside>
+      </div>
+      <div class="wrap also"><h2>Shop these <em>now</em></h2><div class="grid" id="w-also"></div></div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/site-config.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+  (function () {
+    const item = CATALOG.get(new URLSearchParams(location.search).get("item")) || CATALOG.items.find(i => i.status === "coming");
+    const f = document.getElementById("w-form");
+    f.dataset.offer = (item.status === "soldout" ? "Waitlist: " : "Notify: ") + item.name;
+    document.getElementById("w-name").innerHTML = SITE.ph(item.name);
+    document.getElementById("w-price").innerHTML = SITE.ph(item.price);
+    document.getElementById("w-art").innerHTML = SITE.art(item);
+    const b = CATALOG.badges[item.status];
+    if (b) { const el = document.getElementById("w-badge"); el.textContent = b.text; el.className = "badge " + b.cls; el.hidden = false; }
+    if (item.status === "soldout") {
+      document.getElementById("w-title").innerHTML = "Join the <em>waitlist</em>";
+      document.getElementById("w-sub").textContent = "Sold out for now. Pick your size and we'll email you if it restocks.";
+    }
+    const also = CATALOG.items.filter(i => i.id !== item.id && i.cat === item.cat && ["live","new","low"].includes(i.status))
+      .concat(CATALOG.items.filter(i => ["new","live"].includes(i.status))).filter((v,i,a) => a.indexOf(v) === i && v.id !== item.id).slice(0, 3);
+    document.getElementById("w-also").innerHTML = also.map(SITE.card).join("");
+  })();
+  </script>
+  <script src="js/forms.js"></script>
+</body>
+</html>

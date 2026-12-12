@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop — New in</title>
+  <meta name="description" content="Shop every piece in the boutique, filtered by vibe.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Caveat:wght@600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="shop">
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="sticker">The shop</span>
+        <h1>Everything <em>we're</em><br>obsessed with.</h1>
+        <p>Sizes <span data-brand="sizeRange"></span>. Tap a piece to buy it securely through <span data-brand="checkoutTool"></span>.</p>
+      </div>
+    </section>
+    <section class="section" id="vibes">
+      <div class="wrap">
+        <div class="filters" role="group" aria-label="Filter by vibe" data-vibe-filter="#all-products"></div>
+        <div class="grid grid--4" id="all-products" data-products="all"></div>
+        <p data-empty hidden style="font-size:18px">Nothing in this vibe right now. <a href="vip.html">Join the VIP list</a> to hear when it restocks.</p>
+      </div>
+    </section>
+    <section class="section section--butter">
+      <div class="wrap duo" style="align-items:center">
+        <div>
+          <h2 style="font-size:clamp(44px,6vw,72px)">Can't <em>decide?</em></h2>
+          <p style="font-size:18px;margin-top:12px">Give a gift card and let them pick.</p>
+        </div>
+        <div><a class="btn btn--cherry" href="#" data-gift>Buy a gift card →</a></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/site-config.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/main.js"></script>
+  <script>document.querySelectorAll("[data-gift]").forEach(a => a.setAttribute("href", SITE_CONFIG.links.GIFT_CARD_URL));</script>
+  <script src="js/forms.js"></script>
+</body>
+</html>

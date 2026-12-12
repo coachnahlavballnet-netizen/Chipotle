@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join the VIP list</title>
+  <meta name="description" content="Join the free VIP list for early access to new drops and restock alerts.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Caveat:wght@600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="vip">
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="page-hero page-hero--butter">
+      <div class="wrap">
+        <span class="sticker" style="background:var(--pink)">VIP list</span>
+        <h1>First dibs,<br><em>always.</em></h1>
+        <p>Free to join. Hear about drops before they hit the site, and get restock alerts in your size.</p>
+      </div>
+    </section>
+    <section class="section" style="padding-top:40px">
+      <div class="wrap form-layout">
+        <form class="panel" data-form="VIP" data-offer="VIP list" data-handoff="message" novalidate>
+          <div class="steps" aria-hidden="true"><span class="on"></span><span></span></div>
+        <fieldset data-step="1">
+          <legend>Join for free</legend>
+          <div class="field-row">
+            <div class="field"><label for="v-fn">First name</label><input id="v-fn" name="first_name" autocomplete="given-name" required></div>
+            <div class="field"><label for="v-ln">Last name</label><input id="v-ln" name="last_name" autocomplete="family-name" required></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="v-em">Email</label><input id="v-em" name="email" type="email" autocomplete="email" required></div>
+            <div class="field"><label for="v-ph">Phone</label><input id="v-ph" name="phone" type="tel" autocomplete="tel" required></div>
+          </div>
+          <div class="form-actions"><button class="btn btn--cherry" type="button" data-next-step>Next →</button></div>
+          <p class="form-note">We save your details first, so you never have to type them twice.</p>
+        </fieldset>
+        <fieldset data-step="2" hidden>
+          <legend>Make it personal <span class="opt" style="font-family:var(--font-sans);font-style:normal;font-size:15px">(all optional)</span></legend>
+          <div class="field"><span class="label">Your sizes <span class="opt">(for restock alerts)</span></span><div class="choice-group"><label class="choice"><input type="checkbox" name="sizes" value="XS"><span>XS</span></label><label class="choice"><input type="checkbox" name="sizes" value="S"><span>S</span></label><label class="choice"><input type="checkbox" name="sizes" value="M"><span>M</span></label><label class="choice"><input type="checkbox" name="sizes" value="L"><span>L</span></label><label class="choice"><input type="checkbox" name="sizes" value="XL"><span>XL</span></label><label class="choice"><input type="checkbox" name="sizes" value="1X"><span>1X</span></label><label class="choice"><input type="checkbox" name="sizes" value="2X"><span>2X</span></label><label class="choice"><input type="checkbox" name="sizes" value="3X"><span>3X</span></label></div></div>
+          <div class="field"><span class="label">Your vibe <span class="opt">(pick any)</span></span><div class="choice-group">
+            <label class="choice"><input type="checkbox" name="vibes" value="Night out"><span>Night out</span></label>
+            <label class="choice"><input type="checkbox" name="vibes" value="Soft girl"><span>Soft girl</span></label>
+            <label class="choice"><input type="checkbox" name="vibes" value="Y2K"><span>Y2K</span></label>
+            <label class="choice"><input type="checkbox" name="vibes" value="Everyday"><span>Everyday</span></label>
+            <label class="choice"><input type="checkbox" name="vibes" value="Office-ish"><span>Office-ish</span></label>
+          </div></div>
+          <div class="field"><label for="v-bday">Birthday <span class="opt">(optional, MM/DD)</span></label><input id="v-bday" name="birthday" placeholder="MM/DD" inputmode="numeric" pattern="^(0?[1-9]|1[0-2])/(0?[1-9]|[12][0-9]|3[01])$"></div>
+          <label class="check"><input type="checkbox" name="texts_ok" value="Yes"> Text me about drops <span class="opt">(optional)</span></label>
+          <div class="field">
+            <label for="v-ref">Who referred you? <span class="opt">(optional)</span></label>
+            <input id="v-ref" name="referred_by" placeholder="First name and last name or initial">
+          </div>
+          <button class="linkish" type="button" data-show-code>Have a referral code instead?</button>
+          <div class="field" data-code-wrap hidden><label for="v-code">Referral code</label><input id="v-code" name="referral_code"></div>
+          <div class="form-actions">
+            <button class="btn" type="button" data-prev-step>← Back</button>
+            <button class="btn btn--cherry" type="submit">Join the list →</button>
+          </div>
+          <p class="form-note">By submitting, you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
+          <div class="form-msg" role="status" aria-live="polite" hidden></div>
+        </fieldset>
+          <template data-success>You're in! ✦ Watch your inbox for the next drop.</template>
+        </form>
+        <aside class="side">
+          <div class="panel">
+            <h3>What you get</h3>
+            <ul class="next-list"><li>Early access to new drops</li><li>Restock alerts for your size</li><li data-ph>[[VIP PERK]]</li></ul>
+          </div>
+          <div class="panel" style="background:var(--pink)">
+            <h3>Already have an account?</h3>
+            <a class="btn btn--sm" href="#" data-account>My account →</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/site-config.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/main.js"></script>
+  <script>document.querySelectorAll("[data-account]").forEach(a => a.setAttribute("href", SITE_CONFIG.links.MEMBER_PORTAL_URL));</script>
+  <script src="js/forms.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a styling session</title>
+  <meta name="description" content="Book a one-on-one styling session in store or online.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Caveat:wght@600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="styling">
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="sticker">Styling sessions</span>
+        <h1>Your personal<br><em>hype girl.</em></h1>
+        <p>Tell us what you're dressing for. We'll pull pieces in your size before you arrive, or style you over video.</p>
+      </div>
+    </section>
+    <section class="section" style="padding-top:40px">
+      <div class="wrap form-layout">
+        <form class="panel" data-form="STYLING" data-offer="Styling session" data-handoff="url:SCHEDULER_URL_STYLING" novalidate>
+          <div class="steps" aria-hidden="true"><span class="on"></span><span></span></div>
+        <fieldset data-step="1">
+          <legend>Who are we styling?</legend>
+          <div class="field-row">
+            <div class="field"><label for="s-fn">First name</label><input id="s-fn" name="first_name" autocomplete="given-name" required></div>
+            <div class="field"><label for="s-ln">Last name</label><input id="s-ln" name="last_name" autocomplete="family-name" required></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="s-em">Email</label><input id="s-em" name="email" type="email" autocomplete="email" required></div>
+            <div class="field"><label for="s-ph">Phone</label><input id="s-ph" name="phone" type="tel" autocomplete="tel" required></div>
+          </div>
+          <div class="form-actions"><button class="btn btn--cherry" type="button" data-next-step>Next →</button></div>
+          <p class="form-note">We save your details first, so you never have to type them twice.</p>
+        </fieldset>
+        <fieldset data-step="2" hidden>
+          <legend>What are we dressing for?</legend>
+          <div class="field">
+            <span class="label">Session type</span>
+            <div class="choice-group">
+              <label class="choice"><input type="radio" name="session_type" value="In store" checked><span>In store</span></label>
+              <label class="choice"><input type="radio" name="session_type" value="Virtual"><span>Virtual</span></label>
+            </div>
+          </div>
+          <div class="field">
+            <span class="label">The occasion</span>
+            <div class="choice-group">
+              <label class="choice"><input type="radio" name="occasion" value="Event or wedding guest" required><span>Event / wedding guest</span></label>
+              <label class="choice"><input type="radio" name="occasion" value="Vacation"><span>Vacation</span></label>
+              <label class="choice"><input type="radio" name="occasion" value="Work"><span>Work</span></label>
+              <label class="choice"><input type="radio" name="occasion" value="Closet refresh"><span>Closet refresh</span></label>
+            </div>
+          </div>
+          <div class="field"><span class="label">Your usual sizes <span class="opt">(optional, pick any)</span></span><div class="choice-group"><label class="choice"><input type="checkbox" name="sizes" value="XS"><span>XS</span></label><label class="choice"><input type="checkbox" name="sizes" value="S"><span>S</span></label><label class="choice"><input type="checkbox" name="sizes" value="M"><span>M</span></label><label class="choice"><input type="checkbox" name="sizes" value="L"><span>L</span></label><label class="choice"><input type="checkbox" name="sizes" value="XL"><span>XL</span></label><label class="choice"><input type="checkbox" name="sizes" value="1X"><span>1X</span></label><label class="choice"><input type="checkbox" name="sizes" value="2X"><span>2X</span></label><label class="choice"><input type="checkbox" name="sizes" value="3X"><span>3X</span></label></div></div>
+          <div class="field"><label for="s-notes">Anything we should know? <span class="opt">(optional)</span></label><textarea id="s-notes" name="notes" placeholder="Colors you love, things you never wear, budget…"></textarea></div>
+          <div class="field">
+            <label for="s-ref">Who referred you? <span class="opt">(optional)</span></label>
+            <input id="s-ref" name="referred_by" placeholder="First name and last name or initial">
+          </div>
+          <button class="linkish" type="button" data-show-code>Have a referral code instead?</button>
+          <div class="field" data-code-wrap hidden><label for="s-code">Referral code</label><input id="s-code" name="referral_code"></div>
+          <div class="form-actions">
+            <button class="btn" type="button" data-prev-step>← Back</button>
+            <button class="btn btn--cherry" type="submit">Pick a time →</button>
+          </div>
+          <p class="form-note">Next you'll choose a time. Your name and email will already be filled in. <span data-ph>[[PAYMENT NOTE: free, deposit, or pay at visit]]</span></p>
+          <p class="form-note">By submitting, you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
+          <div class="form-msg" role="status" aria-live="polite" hidden></div>
+        </fieldset>
+          <template data-success>Love it! Opening the calendar so you can grab a time…</template>
+        </form>
+        <aside class="side">
+          <div class="panel">
+            <h3>How it works</h3>
+            <ol class="next-list"><li>Tell us about you and the occasion.</li><li>Pick a time that works.</li><li>We pull pieces in your size.</li><li>Try on, no pressure to buy.</li></ol>
+          </div>
+          <div class="panel" style="background:var(--butter)">
+            <h3>The details</h3>
+            <ul class="next-list"><li data-ph>[[LENGTH]] minutes</li><li data-ph>[[PRICE: Styling session]]</li><li data-ph>[[CANCELLATION RULE]]</li></ul>
+          </div>
+        </aside>
+      </div>
+      <div class="wrap also"><h2>You might also <em>like</em></h2><div class="grid" data-also-like="slip-dress,blazer,bag"></div></div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/site-config.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>

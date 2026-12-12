@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan a shopping party</title>
+  <meta name="description" content="Book the boutique after hours for a private shopping party.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Caveat:wght@600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="parties">
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="page-hero page-hero--cherry">
+      <div class="wrap">
+        <span class="sticker">Shopping parties</span>
+        <h1>The shop is<br><em>all yours.</em></h1>
+        <p>Birthdays, bachelorettes, girls' night. Tell us the plan and we'll reply <span data-brand="responseTime"></span> with dates and pricing.</p>
+      </div>
+    </section>
+    <section class="section" style="padding-top:40px">
+      <div class="wrap form-layout">
+        <form class="panel" data-form="PARTY" data-offer="Shopping party" data-handoff="message" novalidate>
+          <div class="steps" aria-hidden="true"><span class="on"></span><span></span></div>
+        <fieldset data-step="1">
+          <legend>Who's hosting?</legend>
+          <div class="field-row">
+            <div class="field"><label for="p-fn">First name</label><input id="p-fn" name="first_name" autocomplete="given-name" required></div>
+            <div class="field"><label for="p-ln">Last name</label><input id="p-ln" name="last_name" autocomplete="family-name" required></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="p-em">Email</label><input id="p-em" name="email" type="email" autocomplete="email" required></div>
+            <div class="field"><label for="p-ph">Phone</label><input id="p-ph" name="phone" type="tel" autocomplete="tel" required></div>
+          </div>
+          <div class="form-actions"><button class="btn btn--cherry" type="button" data-next-step>Next →</button></div>
+          <p class="form-note">We save your details first, so you never have to type them twice.</p>
+        </fieldset>
+        <fieldset data-step="2" hidden>
+          <legend>Tell us the plan</legend>
+          <div class="field">
+            <span class="label">What are we celebrating?</span>
+            <div class="choice-group">
+              <label class="choice"><input type="radio" name="occasion" value="Birthday" required><span>Birthday</span></label>
+              <label class="choice"><input type="radio" name="occasion" value="Bachelorette"><span>Bachelorette</span></label>
+              <label class="choice"><input type="radio" name="occasion" value="Girls' night"><span>Girls' night</span></label>
+              <label class="choice"><input type="radio" name="occasion" value="Something else"><span>Something else</span></label>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="p-date">Preferred date</label><input id="p-date" name="preferred_date" type="date" required></div>
+            <div class="field"><label for="p-n">How many guests?</label><input id="p-n" name="guests" type="number" min="2" inputmode="numeric" required></div>
+          </div>
+          <div class="field"><label for="p-alt">Backup date <span class="opt">(optional)</span></label><input id="p-alt" name="backup_date" type="date"></div>
+          <div class="field"><label for="p-notes">Anything else? <span class="opt">(optional)</span></label><textarea id="p-notes" name="notes" placeholder="Bringing snacks? Theme? Budget per guest?"></textarea></div>
+          <div class="field">
+            <label for="p-ref">Who referred you? <span class="opt">(optional)</span></label>
+            <input id="p-ref" name="referred_by" placeholder="First name and last name or initial">
+          </div>
+          <button class="linkish" type="button" data-show-code>Have a referral code instead?</button>
+          <div class="field" data-code-wrap hidden><label for="p-code">Referral code</label><input id="p-code" name="referral_code"></div>
+          <div class="form-actions">
+            <button class="btn" type="button" data-prev-step>← Back</button>
+            <button class="btn btn--cherry" type="submit">Send my party request →</button>
+          </div>
+          <p class="form-note">No payment now. If you book, <span data-ph>[[DEPOSIT RULE]]</span> holds your date.</p>
+          <p class="form-note">By submitting, you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
+          <div class="form-msg" role="status" aria-live="polite" hidden></div>
+        </fieldset>
+          <template data-success>Party request received! 🎉 We'll reply <span class="ph">[[RESPONSE TIME]]</span> with open dates and pricing.</template>
+        </form>
+        <aside class="side">
+          <div class="panel">
+            <h3>Have these ready</h3>
+            <ul class="next-list"><li>A date (and a backup)</li><li>Rough guest count</li><li>The occasion</li></ul>
+          </div>
+          <div class="panel" style="background:var(--pink)">
+            <h3>What's included</h3>
+            <ul class="next-list"><li>The shop, after hours</li><li data-ph>Up to [[MAX GUESTS]] guests</li><li data-ph>[[PARTY PERK]]</li><li data-ph>[[PRICE or "priced after we chat"]]</li></ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/site-config.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>
