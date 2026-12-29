@@ -2,6 +2,8 @@
 
 Approved hooks only.
 
+# Funny hooks
+
 ## 1. "She works hard, but she's still on the bench"
 
 - "$3,000 in club fees and your daughter's main position is... left bench? I got something for you."
@@ -36,6 +38,30 @@ Approved hooks only.
 - "The ball cart gets more one-on-one time with her coach than she does? Let's talk."
 - "Grandma's the one telling her to follow through? Ma'am... Grandma bowls. Come see me."
 
-## Closing line for every ad
+## Closing line for funny ads
 
 "I run small semi-private lessons, so she gets more touches, real corrections, and a plan. Comment READY and I'll send you this week's openings."
+
+# Serious hooks
+
+## 1. "She works hard, but she's still on the bench"
+
+- "Your daughter doesn't need to work harder. She needs someone to show her what to work on."
+- "She never misses practice. She never complains. And she's still waiting for her chance."
+- "Most players on the bench don't lack effort. They have one or two skills holding them back, and those can be trained."
+
+## 2. "She loses confidence after one mistake"
+
+- "Your daughter isn't afraid of the ball. She's afraid of letting everyone down."
+- "Telling her to 'shake it off' doesn't work if nobody has taught her how."
+- "Confidence doesn't come from a pep talk. It comes from knowing you've done it a hundred times."
+
+## 3. "She isn't getting enough individual attention"
+
+- "More practice won't fix a bad habit. It makes the habit stronger."
+- "Team practice teaches her how to play with the team. Who's teaching her the skills to do it?"
+- "One small correction can change her serve. But someone has to be close enough to see it."
+
+## Closing line for serious ads
+
+"I coach semi-private volleyball lessons in small groups, so every athlete gets personal correction and a clear plan. Message me READY and I'll help you find the right group."
