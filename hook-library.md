@@ -23,6 +23,7 @@ Approved hooks only.
 - "She missed one serve and apologized to her team, the ref, and a lady named Linda in row three? Let's fix that."
 - "One bad pass and now she's avoiding the ball like kids avoid vegetables? I got something for that."
 - "One bad pass landed in Uncle Mike's nachos, and she hasn't called for a ball since? I got something for that."
+- "She missed one serve, and now she's looking at the ball like it said something about her mama? Let's fix that."
 
 ## 3. "She isn't getting enough individual attention"
 
@@ -33,6 +34,7 @@ Approved hooks only.
 - "You asked what her coach fixed this week, and she said 'the net'? I got something for you."
 - "Dad watched one YouTube video, and now he's her hitting coach? Sir, sit down. I got you."
 - "The ball cart gets more one-on-one time with her coach than she does? Let's talk."
+- "Grandma's the one telling her to follow through? Ma'am... Grandma bowls. Come see me."
 
 ## Closing line for every ad
 
