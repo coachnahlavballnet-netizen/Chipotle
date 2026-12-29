@@ -13,6 +13,8 @@ Approved hooks only.
 - "Her jersey came home so clean you folded it and put it right back in the drawer? I got something for you."
 - "Your daughter's been on that bench so long she's getting mail there? Let's talk."
 - "The guy mopping the floor got more court time than your daughter? I got something for you."
+- "You spent 45 minutes on those braids, ribbon and everything... for the bench? Come here, let me help."
+- "You paid to park, paid to get in, paid $9 for a hot dog... and the hot dog was the highlight? I got something for you."
 
 ## 2. "She loses confidence after one mistake"
 
@@ -20,6 +22,7 @@ Approved hooks only.
 - "Your daughter's called 'mine' zero times this season, but she's said 'sorry' 400 times? Let's fix that."
 - "She missed one serve and apologized to her team, the ref, and a lady named Linda in row three? Let's fix that."
 - "One bad pass and now she's avoiding the ball like kids avoid vegetables? I got something for that."
+- "One bad pass landed in Uncle Mike's nachos, and she hasn't called for a ball since? I got something for that."
 
 ## 3. "She isn't getting enough individual attention"
 
@@ -27,6 +30,9 @@ Approved hooks only.
 - "The only personal feedback she got all season was 'move your feet'? Move them WHERE, coach?! Come see me."
 - "Her private coach right now is a guy on TikTok named Kyle? Ma'am. Come see me."
 - "You're paying $3,000 a year, and the most coaching she gets is from Karen in the bleachers? I got something for you."
+- "You asked what her coach fixed this week, and she said 'the net'? I got something for you."
+- "Dad watched one YouTube video, and now he's her hitting coach? Sir, sit down. I got you."
+- "The ball cart gets more one-on-one time with her coach than she does? Let's talk."
 
 ## Closing line for every ad
 
