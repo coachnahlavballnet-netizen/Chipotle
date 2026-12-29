@@ -65,3 +65,25 @@ Approved hooks only.
 ## Closing line for serious ads
 
 "I coach semi-private volleyball lessons in small groups, so every athlete gets personal correction and a clear plan. Message me READY and I'll help you find the right group."
+
+# Teaching and conversation hooks
+
+These promise an answer, so give it in the video before the pitch.
+
+## 1. "She works hard, but she's still on the bench"
+
+- (Hot take) "Unpopular opinion: switching clubs won't fix your daughter's playing time."
+- (Mistake callout) "Stop asking the coach 'why isn't she playing?' Have your daughter ask this instead."
+- (Challenge) "Ask your daughter to name the one skill she's working on right now. If she can't, watch this."
+
+## 2. "She loses confidence after one mistake"
+
+- (Quick tip) "Teach your daughter this five-second reset for after a missed serve."
+- (Hot take) "I want my athletes to miss serves in training. Here's why."
+- (Mistake callout) "The first thing most parents say on the ride home is the last thing she needs to hear."
+- (Challenge) "Next match, don't watch the ball. Watch your daughter after a mistake, then tell me what you saw."
+
+## 3. "She isn't getting enough individual attention"
+
+- (Her voice) "'Practice was good.' Ask her this instead, and you'll find out what she really learned."
+- (Mistake callout) "You're paying for more practice when what she's missing is feedback."
