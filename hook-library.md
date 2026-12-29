@@ -12,17 +12,21 @@ Approved hooks only.
 - "You spent $600 on the tournament weekend and she played four points? That's $150 a point. Ma'am, those are Beyoncé prices."
 - "Her jersey came home so clean you folded it and put it right back in the drawer? I got something for you."
 - "Your daughter's been on that bench so long she's getting mail there? Let's talk."
+- "The guy mopping the floor got more court time than your daughter? I got something for you."
 
 ## 2. "She loses confidence after one mistake"
 
 - "She misses one serve and looks at you like she just crashed your car? I got something for that."
 - "Your daughter's called 'mine' zero times this season, but she's said 'sorry' 400 times? Let's fix that."
+- "She missed one serve and apologized to her team, the ref, and a lady named Linda in row three? Let's fix that."
+- "One bad pass and now she's avoiding the ball like kids avoid vegetables? I got something for that."
 
 ## 3. "She isn't getting enough individual attention"
 
 - "You ask what she worked on at practice, and she says 'shagging balls'? Ma'am, that's cardio."
 - "The only personal feedback she got all season was 'move your feet'? Move them WHERE, coach?! Come see me."
 - "Her private coach right now is a guy on TikTok named Kyle? Ma'am. Come see me."
+- "You're paying $3,000 a year, and the most coaching she gets is from Karen in the bleachers? I got something for you."
 
 ## Closing line for every ad
 
